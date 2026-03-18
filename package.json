@@ -1,0 +1,47 @@
+{
+  "name": "ddg-lite",
+  "version": "1.0.0",
+  "description": "A lightweight, hybrid ESM/CJS DuckDuckGo search results scraper.",
+  "main": "index.js",
+  "exports": {
+    ".": {
+      "import": "./index.mjs",
+      "require": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.mjs",
+    "lib/"
+  ],
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "duckduckgo",
+    "search",
+    "scraper",
+    "ddg",
+    "ddg-lite",
+    "dgg",
+    "api",
+    "lite"
+  ],
+  "author": "gilangf3000",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gilangf3000/ddg-lite.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gilangf3000/ddg-lite/issues"
+  },
+  "homepage": "https://github.com/gilangf3000/ddg-lite#readme",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "axios-cookiejar-support": "^6.0.5",
+    "cheerio": "^1.2.0",
+    "tough-cookie": "^6.0.1"
+  }
+}

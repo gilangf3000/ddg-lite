@@ -1,6 +1,13 @@
-# DuckDuckGo Lite Scraper
+<div align="center">
+  <h1>🦆 ddg-lite</h1>
+  <p><strong>A blazing fast, lightweight, and hybrid (ESM/CJS) DuckDuckGo search library for Node.js</strong></p>
 
-A lightweight, modular DuckDuckGo search results scraper for Node.js.
+  [![npm version](https://badge.fury.io/js/ddg-lite.svg)](https://badge.fury.io/js/ddg-lite)
+  [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+</div>
+
+`ddg-lite` is a powerful, dependency-light web scraper for retrieving search results from DuckDuckGo Lite. Built with built-in anti-ban mechanisms like highly randomized User-Agents and programmatic delays, it is the perfect zero-configuration search API alternative for Node.js developers.
 
 ## Installation
 
